@@ -40,7 +40,7 @@ jobs:
       CGO_ENABLED: 1
     steps:
       - name: Checkout codebase
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Set up NDK
         id: setup-ndk
